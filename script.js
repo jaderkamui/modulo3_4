@@ -27,4 +27,6 @@ let nombreUsuario = inicialNombre + primerasApellido + numeroAleatorio;
 // ----------------------------
 // 5. RESULTADO FINAL
 // ----------------------------
-console.log("Tu nuevo nombre de usuario es: " + nombreUsuario);
+console.log("Tu nuevo nombre de usuario es : " + nombreUsuario);
+
+
